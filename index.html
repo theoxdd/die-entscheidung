@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Bitte tanz nicht mit Carlo 💖</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💖</text></svg>" />
+</head>
+<body>
+
+  <!-- ░░ TOP MARQUEE BANNER ░░ -->
+  <div class="marquee-wrapper top">
+    <div class="marquee-track" id="marqueeTop"></div>
+  </div>
+
+  <!-- ░░ FLOATING HEARTS ░░ -->
+  <div class="hearts-container" id="heartsContainer"></div>
+
+  <!-- ░░ BACKGROUND RAIN TEXT ░░ -->
+  <div class="bg-rain" id="bgRain"></div>
+
+  <!-- ░░ MAIN CONTENT ░░ -->
+  <main class="page">
+    <div class="card">
+      <h1 class="main-title">
+        Hey Lola! 💕
+        <em>Bitte tanz nicht mit Carlo</em>
+      </h1>
+      <p class="question">
+        Mit wem willst du <span>beim Abiball</span> tanzen?
+      </p>
+
+      <div class="btn-wrapper">
+        <!-- GOOD BUTTON -->
+        <button class="btn btn-good" onclick="goToSuccess()">
+          ✨ Ich tanze mit Theo oder jemand anderem
+        </button>
+
+        <!-- BAD BUTTON (will run away) -->
+        <div id="carloWrapper" style="width:100%;display:flex;justify-content:center;">
+          <button class="btn btn-escape" id="carloBtn">
+            🚫 Ich tanze mit Carlo
+          </button>
+        </div>
+      </div>
+
+      <div class="card-footer">✨💖🌸💫🌷</div>
+      <p class="deco-text">
+        bitte tanz nicht mit carlo · bitte tanz nicht mit carlo · bitte tanz nicht mit carlo · bitte tanz nicht mit carlo · bitte tanz nicht mit carlo
+      </p>
+    </div>
+  </main>
+
+  <!-- ░░ BOTTOM MARQUEE BANNER ░░ -->
+  <div class="marquee-wrapper bottom">
+    <div class="marquee-track reverse" id="marqueeBottom"></div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
